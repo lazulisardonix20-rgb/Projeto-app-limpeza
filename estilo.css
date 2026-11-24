@@ -1,0 +1,52 @@
+/* 1. Estilo da página inteira */
+body {
+  background-color: #EAF6FF;      /* MUDE A COR DE FUNDO */
+  color: #19364D;                 /* MUDE A COR DO TEXTO */
+  font-family: Arial, sans-serif;
+  font-size: 18px;
+}
+
+/* 2. Estilo dos títulos */
+h1, h2, h3 {
+  color: #19364D;                 /* MUDE A COR DOS TÍTULOS */
+}
+
+/* 3. Caixa do cartão */
+.cartao {
+  background-color: #FFFFFF;      /* MUDE A COR DO CARTÃO */
+  border: 2px solid #B9DF8A;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+/* 4. Imagem central */
+.area-imagem {
+  text-align: center;
+}
+
+.foto-destaque {
+  width:90%;                   /* MUDE O TAMANHO DA FOTO */
+}
+
+/* 5. Foco do teclado (NÃO APAGAR) */
+input:focus, button:focus {
+  outline: 4px solid #97B9B9;
+}
+   
+/* 6. Estilo dos Campos de Formulário (input) e Caixas de Grupo (fieldset) */
+fieldset {
+  border: 2px solid #B9DF8A;      /* Borda amarela agrupando as opções */
+  padding: 15px;                  /* Espaço interno */
+  margin-bottom: 20px;            /* Espaço externo abaixo do grupo */
+}
+
+   /* 7. Estilo dos Botões (button) */
+button {
+  background-color: #28668f;      /* Botão amarelo ouro de alto destaque */
+  color: #FFFFFF;                 /* Texto preto no botão (máximo contraste) */
+  font-size: 18px;                /* Tamanho de letra legível */
+  font-weight: bold;              /* Texto em negrito */
+  padding: 13px 21px;             /* Tamanho confortável para clicar */
+  border: none;                   /* Remove borda padrão feia */
+  cursor: pointer;                /* Mostra a mãozinha ao passar o mouse */
+}

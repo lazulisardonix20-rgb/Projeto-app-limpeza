@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+
+ <header>
+    <h1>Clearly - Cadastre e contrate!</h1>
+  </header>
+
+<body>
+    <form>
+        <h2>Dados pessoais</h2>
+
+        <p>
+          <label for="nome-servidor">Nome completo:</label>
+          <input type="text" id="nome-servidor" placeholder="Digite seu nome" required>
+        </p> 
+    
+        <p>
+          <label for="data-nasc-servidor">Data de nascimento:</label>
+          <input type="date" id="data-nasc-servidor" placeholder="Digite sua data de nascimento">
+        </p>
+
+        <p>
+          <label for = "email-servidor" >E-mail:</label>
+          <input type="email" id="email-servidor" minlength="3" aria-describedby="dica-email">
+        </p>
+
+          <p>
+            <label for="senha">Senha: </label>
+            <input type="password" id="senha" required>
+        </p>
+
+        <! <fieldset>
+          <legend>1. Escolha apenas UMA opção favorita:</legend>
+          
+          <input type="radio" id="op1" name="favorito" value="opcao1">
+          <label for="op1">exemplo1</label><br>
+
+          <input type="radio" id="op2" name="favorito" value="opcao2">
+          <label for="op2">exemplo2</label>
+        </fieldset>
+
+        <!-- Exemplo de CHECKBOX (Escolha MÚLTIPLA - Novidade!) -->
+        <fieldset>
+          <legend>2. Marque TODAS as opções que você gosta (Checkbox):</legend>
+
+          <input type="checkbox" id="check1" name="interesses" value="item1">
+          <label for="check1">exemplo1</label><br>
+
+          <input type="checkbox" id="check2" name="interesses" value="item2">
+          <label for="check2">exemplo2</label><br>
+
+          <input type="checkbox" id="check3" name="interesses" value="item3">
+          <label for="check3">exemplo3</label>
+        </fieldset>
+
+        <button type="submit">Enviar</button>
+      </form>
+
+<footer>
+    <p>Clearly - Lazuli Feitosa & Juliana de Freitas - 2026</p>
+</footer>
+</body>
+</html>
