@@ -1,52 +1,230 @@
-/* 1. Estilo da página inteira */
+/* 1. ESTILO GERAL DA PÁGINA */
+
 body {
-  background-color: #EAF6FF;      /* MUDE A COR DE FUNDO */
-  color: #19364D;                 /* MUDE A COR DO TEXTO */
-  font-family: Arial, sans-serif;
-  font-size: 18px;
+    background-color: #EAF6FF;
+    color: #19364D;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
 }
 
-/* 2. Estilo dos títulos */
-h1, h2, h3 {
-  color: #19364D;                 /* MUDE A COR DOS TÍTULOS */
+/* 2. CABEÇALHO */
+
+header {
+    background-color: #D5EAF7;
+    text-align: center;
+    padding: 30px 20px;
+    border-bottom: 4px solid #B9DF8A;
 }
 
-/* 3. Caixa do cartão */
+h1 {
+    color: #19364D;
+    font-size: 32px;
+    margin: 0;
+}
+
+h2 {
+    color: #28668F;
+    font-size: 25px;
+    margin-top: 25px;
+    margin-bottom: 15px;
+}
+
+h3 {
+    color: #19364D;
+}
+
+/* 3. MENU DE NAVEGAÇÃO */
+
+nav {
+    background-color: #FFFFFF;
+    padding: 10px;
+    border-bottom: 2px solid #D5EAF7;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: center;
+}
+
+nav li {
+    display: inline-block;
+    margin: 8px 15px;
+}
+
+nav a {
+    color: #28668F;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 8px;
+}
+
+nav a:hover {
+    background-color: #EAF6FF;
+    color: #19364D;
+}
+
+/* 4. CONTEÚDO PRINCIPAL */
+
+main {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+/* 5. CARTÕES */
+
 .cartao {
-  background-color: #FFFFFF;      /* MUDE A COR DO CARTÃO */
-  border: 2px solid #B9DF8A;
-  border-radius: 12px;
-  padding: 20px;
+    background-color: #FFFFFF;
+    border: 2px solid #B9DF8A;
+    border-radius: 18px;
+    padding: 30px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 12px rgba(25, 54, 77, 0.08);
 }
 
-/* 4. Imagem central */
+/* 6. IMAGEM PRINCIPAL */
+
 .area-imagem {
-  text-align: center;
+    text-align: center;
+    margin: 20px 0;
 }
 
 .foto-destaque {
-  width:90%;                   /* MUDE O TAMANHO DA FOTO */
+    width: 90%;
+    max-width: 850px;
+    border-radius: 16px;
+    border: 4px solid #D5EAF7;
 }
 
-/* 5. Foco do teclado (NÃO APAGAR) */
-input:focus, button:focus {
-  outline: 4px solid #97B9B9;
+/* 7. TEXTOS E LISTAS */
+
+p {
+    margin-bottom: 18px;
 }
-   
-/* 6. Estilo dos Campos de Formulário (input) e Caixas de Grupo (fieldset) */
+
+main ul {
+    padding-left: 30px;
+}
+
+main li {
+    margin-bottom: 8px;
+}
+
+/* 8. FORMULÁRIOS */
+
+form {
+    width: 100%;
+}
+
+form p {
+    margin-bottom: 20px;
+}
+
+label {
+    display: inline-block;
+    margin-bottom: 6px;
+    font-weight: bold;
+    color: #19364D;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="tel"] {
+    display: block;
+    width: 95%;
+    max-width: 600px;
+    padding: 12px;
+    font-size: 18px;
+    font-family: Arial, sans-serif;
+    color: #19364D;
+    background-color: #F5FAFD;
+    border: 2px solid #C5DDEB;
+    border-radius: 9px;
+    margin-top: 5px;
+}
+
+small {
+    display: block;
+    color: #526F82;
+    font-size: 15px;
+    margin-top: 5px;
+}
+
+/* 9. GRUPOS DE OPÇÕES */
+
 fieldset {
-  border: 2px solid #B9DF8A;      /* Borda amarela agrupando as opções */
-  padding: 15px;                  /* Espaço interno */
-  margin-bottom: 20px;            /* Espaço externo abaixo do grupo */
+    background-color: #F5FAFD;
+    border: 2px solid #B9DF8A;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 22px;
 }
 
-   /* 7. Estilo dos Botões (button) */
+legend {
+    color: #28668F;
+    font-weight: bold;
+    padding: 0 8px;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    margin: 8px 8px 8px 3px;
+    width: 18px;
+    height: 18px;
+    vertical-align: middle;
+}
+
+/* 10. BOTÕES */
+
 button {
-  background-color: #28668f;      /* Botão amarelo ouro de alto destaque */
-  color: #FFFFFF;                 /* Texto preto no botão (máximo contraste) */
-  font-size: 18px;                /* Tamanho de letra legível */
-  font-weight: bold;              /* Texto em negrito */
-  padding: 13px 21px;             /* Tamanho confortável para clicar */
-  border: none;                   /* Remove borda padrão feia */
-  cursor: pointer;                /* Mostra a mãozinha ao passar o mouse */
+    background-color: #28668F;
+    color: #FFFFFF;
+    font-size: 19px;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+    padding: 14px 30px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+button:hover {
+    background-color: #19364D;
+}
+
+/* 11. FOCO DO TECLADO - ACESSIBILIDADE */
+
+a:focus,
+input:focus,
+button:focus {
+    outline: 4px solid #97B9B9;
+    outline-offset: 3px;
+}
+
+/* 12. RODAPÉ */
+
+footer {
+    background-color: #D5EAF7;
+    color: #19364D;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    border-top: 4px solid #B9DF8A;
+}
+
+footer p {
+    margin: 0;
+    font-size: 16px;
 }

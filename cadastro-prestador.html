@@ -1,0 +1,185 @@
+```html
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clearly - Cadastro de prestador</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Clearly - Cadastre e ofereça seus serviços!</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="PRINCIPAL.HTML">Página inicial</a></li>
+            <li><a href="CADASTRO-CLIENTE.HTML">Cadastro de cliente</a></li>
+            <li><a href="CADASTRO-PRESTADOR.HTML">Cadastro de prestador</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <section class="cartao">
+
+            <form>
+
+                <h2>Dados pessoais</h2>
+
+                <p>
+                    <label for="nome-servidor">Nome completo:</label>
+                    <input type="text" id="nome-servidor" name="nome-servidor"
+                        placeholder="Digite seu nome" minlength="3"
+                        aria-describedby="dica-nome" required>
+                    <small id="dica-nome">Informe seu nome completo, com pelo menos 3 caracteres.</small>
+                </p>
+
+                <p>
+                    <label for="email-servidor">E-mail:</label>
+                    <input type="email" id="email-servidor" name="email-servidor"
+                        placeholder="Digite seu e-mail"
+                        aria-describedby="dica-email" required>
+                    <small id="dica-email">Informe um endereço de e-mail válido.</small>
+                </p>
+
+                <p>
+                    <label for="senha-servidor">Senha:</label>
+                    <input type="password" id="senha-servidor" name="senha-servidor"
+                        placeholder="Crie uma senha" minlength="6"
+                        aria-describedby="dica-senha" required>
+                    <small id="dica-senha">A senha deve ter pelo menos 6 caracteres.</small>
+                </p>
+
+                <p>
+                    <label for="telefone-servidor">Telefone:</label>
+                    <input type="tel" id="telefone-servidor" name="telefone-servidor"
+                        placeholder="Digite seu telefone" minlength="8"
+                        aria-describedby="dica-telefone" required>
+                    <small id="dica-telefone">Informe seu telefone com DDD.</small>
+                </p>
+
+                <p>
+                    <label for="cidade-servidor">Cidade:</label>
+                    <input type="text" id="cidade-servidor" name="cidade-servidor"
+                        placeholder="Digite sua cidade" minlength="3"
+                        aria-describedby="dica-cidade" required>
+                    <small id="dica-cidade">Informe a cidade onde você atende.</small>
+                </p>
+
+                <p>
+                    <label for="bairro-servidor">Bairro:</label>
+                    <input type="text" id="bairro-servidor" name="bairro-servidor"
+                        placeholder="Digite seu bairro" minlength="3"
+                        aria-describedby="dica-bairro" required>
+                    <small id="dica-bairro">Informe seu bairro de residência ou atendimento.</small>
+                </p>
+
+                <h2>Informações profissionais</h2>
+
+                <fieldset aria-describedby="dica-servicos">
+                    <legend>Quais serviços de limpeza você oferece? Marque todas as opções:</legend>
+
+                    <small id="dica-servicos">Você pode selecionar mais de um serviço.</small><br>
+
+                    <input type="checkbox" id="residencial" name="servicos" value="Limpeza residencial">
+                    <label for="residencial">Limpeza residencial</label><br>
+
+                    <input type="checkbox" id="comercial" name="servicos" value="Limpeza comercial">
+                    <label for="comercial">Limpeza comercial</label><br>
+
+                    <input type="checkbox" id="pesada" name="servicos" value="Limpeza pesada">
+                    <label for="pesada">Limpeza pesada</label><br>
+
+                    <input type="checkbox" id="vidros" name="servicos" value="Limpeza de vidros">
+                    <label for="vidros">Limpeza de vidros</label><br>
+
+                    <input type="checkbox" id="organizacao" name="servicos" value="Organização de ambientes">
+                    <label for="organizacao">Organização de ambientes</label><br>
+
+                    <input type="checkbox" id="outros" name="servicos" value="Outros">
+                    <label for="outros">Outros</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Você possui experiência profissional na área?</legend>
+
+                    <input type="radio" id="experiencia-sim" name="experiencia"
+                        value="Sim" required>
+                    <label for="experiencia-sim">Sim, tenho experiência.</label><br>
+
+                    <input type="radio" id="experiencia-nao" name="experiencia"
+                        value="Não">
+                    <label for="experiencia-nao">Não, estou começando.</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Você possui seus próprios materiais de limpeza?</legend>
+
+                    <input type="radio" id="materiais-sim" name="materiais"
+                        value="Sim" required>
+                    <label for="materiais-sim">Sim, possuo meus próprios materiais.</label><br>
+
+                    <input type="radio" id="materiais-nao" name="materiais"
+                        value="Não">
+                    <label for="materiais-nao">Não, preciso que o cliente forneça.</label><br>
+
+                    <input type="radio" id="materiais-parcial" name="materiais"
+                        value="Parcialmente">
+                    <label for="materiais-parcial">Possuo alguns materiais.</label>
+                </fieldset>
+
+                <fieldset aria-describedby="dica-locais">
+                    <legend>Em quais locais você aceita realizar serviços?</legend>
+
+                    <small id="dica-locais">Você pode selecionar mais de uma opção.</small><br>
+
+                    <input type="checkbox" id="casa" name="locais" value="Casa">
+                    <label for="casa">Casas</label><br>
+
+                    <input type="checkbox" id="apartamento" name="locais" value="Apartamento">
+                    <label for="apartamento">Apartamentos</label><br>
+
+                    <input type="checkbox" id="comercio" name="locais" value="Estabelecimento comercial">
+                    <label for="comercio">Estabelecimentos comerciais</label>
+                </fieldset>
+
+                <fieldset aria-describedby="dica-disponibilidade">
+                    <legend>Qual é sua disponibilidade? Marque todas as opções:</legend>
+
+                    <small id="dica-disponibilidade">Selecione os períodos em que você pode trabalhar.</small><br>
+
+                    <input type="checkbox" id="manha" name="disponibilidade" value="Manhã">
+                    <label for="manha">Manhã</label><br>
+
+                    <input type="checkbox" id="tarde" name="disponibilidade" value="Tarde">
+                    <label for="tarde">Tarde</label><br>
+
+                    <input type="checkbox" id="noite" name="disponibilidade" value="Noite">
+                    <label for="noite">Noite</label><br>
+
+                    <input type="checkbox" id="fim-semana" name="disponibilidade" value="Finais de semana">
+                    <label for="fim-semana">Finais de semana</label>
+                </fieldset>
+
+                <button type="submit" aria-label="Enviar cadastro de prestador de serviços">
+                    Cadastrar
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Clearly - Lazuli Feitosa &amp; Juliana de Freitas - 2026</p>
+    </footer>
+
+</body>
+</html>
+```

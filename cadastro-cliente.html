@@ -1,0 +1,176 @@
+```html
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clearly - Cadastro de cliente</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Clearly - Cadastre e contrate!</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="PRINCIPAL.HTML">Página inicial</a></li>
+            <li><a href="CADASTRO-CLIENTE.HTML">Cadastro de cliente</a></li>
+            <li><a href="CADASTRO-PRESTADOR.HTML">Cadastro de prestador</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <section class="cartao">
+
+            <form>
+
+                <h2>Dados pessoais</h2>
+
+                <p>
+                    <label for="nome-cliente">Nome completo:</label>
+                    <input type="text" id="nome-cliente" name="nome-cliente"
+                        placeholder="Digite seu nome" minlength="3"
+                        aria-describedby="dica-nome" required>
+                    <small id="dica-nome">Informe seu nome completo, com pelo menos 3 caracteres.</small>
+                </p>
+
+                <p>
+                    <label for="email-cliente">E-mail:</label>
+                    <input type="email" id="email-cliente" name="email-cliente"
+                        placeholder="Digite seu e-mail"
+                        aria-describedby="dica-email" required>
+                    <small id="dica-email">Informe um endereço de e-mail válido.</small>
+                </p>
+
+                <p>
+                    <label for="senha-cliente">Senha:</label>
+                    <input type="password" id="senha-cliente" name="senha-cliente"
+                        placeholder="Crie uma senha" minlength="6"
+                        aria-describedby="dica-senha" required>
+                    <small id="dica-senha">A senha deve ter pelo menos 6 caracteres.</small>
+                </p>
+
+                <p>
+                    <label for="telefone-cliente">Telefone:</label>
+                    <input type="tel" id="telefone-cliente" name="telefone-cliente"
+                        placeholder="Digite seu telefone" minlength="8"
+                        aria-describedby="dica-telefone" required>
+                    <small id="dica-telefone">Informe seu telefone com DDD.</small>
+                </p>
+
+                <p>
+                    <label for="cidade-cliente">Cidade:</label>
+                    <input type="text" id="cidade-cliente" name="cidade-cliente"
+                        placeholder="Digite sua cidade" minlength="3"
+                        aria-describedby="dica-cidade" required>
+                    <small id="dica-cidade">Informe a cidade onde o serviço será realizado.</small>
+                </p>
+
+                <p>
+                    <label for="bairro-cliente">Bairro:</label>
+                    <input type="text" id="bairro-cliente" name="bairro-cliente"
+                        placeholder="Digite seu bairro" minlength="3"
+                        aria-describedby="dica-bairro" required>
+                    <small id="dica-bairro">Informe o bairro onde o serviço será realizado.</small>
+                </p>
+
+                <h2>Informações sobre o serviço</h2>
+
+                <fieldset>
+                    <legend>Qual serviço você deseja contratar?</legend>
+
+                    <input type="radio" id="residencial" name="servico"
+                        value="Limpeza residencial" required>
+                    <label for="residencial">Limpeza residencial</label><br>
+
+                    <input type="radio" id="comercial" name="servico"
+                        value="Limpeza comercial">
+                    <label for="comercial">Limpeza comercial</label><br>
+
+                    <input type="radio" id="pesada" name="servico"
+                        value="Limpeza pesada">
+                    <label for="pesada">Limpeza pesada</label><br>
+
+                    <input type="radio" id="vidros" name="servico"
+                        value="Limpeza de vidros">
+                    <label for="vidros">Limpeza de vidros</label><br>
+
+                    <input type="radio" id="organizacao" name="servico"
+                        value="Organização de ambientes">
+                    <label for="organizacao">Organização de ambientes</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Onde o serviço será realizado?</legend>
+
+                    <input type="radio" id="casa" name="local"
+                        value="Casa" required>
+                    <label for="casa">Casa</label><br>
+
+                    <input type="radio" id="apartamento" name="local"
+                        value="Apartamento">
+                    <label for="apartamento">Apartamento</label><br>
+
+                    <input type="radio" id="comercio" name="local"
+                        value="Estabelecimento comercial">
+                    <label for="comercio">Estabelecimento comercial</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Você prefere um profissional que tenha materiais próprios?</legend>
+
+                    <input type="radio" id="materiais-sim" name="preferencia-materiais"
+                        value="Sim" required>
+                    <label for="materiais-sim">Sim</label><br>
+
+                    <input type="radio" id="materiais-nao" name="preferencia-materiais"
+                        value="Não">
+                    <label for="materiais-nao">Não, posso fornecer os materiais.</label><br>
+
+                    <input type="radio" id="materiais-indiferente" name="preferencia-materiais"
+                        value="Indiferente">
+                    <label for="materiais-indiferente">Não tenho preferência.</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Qual período é melhor para você?</legend>
+
+                    <input type="radio" id="periodo-manha" name="periodo"
+                        value="Manhã" required>
+                    <label for="periodo-manha">Manhã</label><br>
+
+                    <input type="radio" id="periodo-tarde" name="periodo"
+                        value="Tarde">
+                    <label for="periodo-tarde">Tarde</label><br>
+
+                    <input type="radio" id="periodo-noite" name="periodo"
+                        value="Noite">
+                    <label for="periodo-noite">Noite</label><br>
+
+                    <input type="radio" id="periodo-indiferente" name="periodo"
+                        value="Indiferente">
+                    <label for="periodo-indiferente">Qualquer período</label>
+                </fieldset>
+
+                <button type="submit" aria-label="Enviar cadastro de cliente">
+                    Cadastrar
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Clearly - Lazuli Feitosa &amp; Juliana de Freitas - 2026</p>
+    </footer>
+
+</body>
+</html>
+```
