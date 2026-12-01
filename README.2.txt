@@ -25,5 +25,3 @@ ESTRUTURA E RECURSOS DESENVOLVIDOS:
 - Imagem ilustrativa na página principal, com descrição alternativa (alt).
 - Formulários com campos identificados por labels, opções de seleção e validação básica.
 - Recursos de acessibilidade para navegação pelo teclado, incluindo destaque de foco nos links, campos e botões.
-
-projeto em desenvolvimento. Ainda serão realizados testes de acessibilidade e melhorias nas páginas.
